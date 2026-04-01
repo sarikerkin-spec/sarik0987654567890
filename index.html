@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G7 Technologies - Premium Web Hosting</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+
+            <a href="#" class="logo-image">
+                <img src="./image copy.png" alt="G7 Technologies Logo" class="logo-img">
+            </a>
+
+            <div class="menu">
+                <a href="#" class="active">Our Services</a>
+                <a href="#">About</a>
+                <a href="#">Blog&News</a>
+                <a href="#">Contact</a>
+            </div>
+
+            <div class="right-menu">
+                <a href="#" class="account">Account</a>
+                <a href="tel:+2349067322844" class="phone">
+                    <i class="fas fa-phone"></i> +234 906 732 2844
+                </a>
+            </div>
+        </div>
+    </nav>
+
+
+
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1>Premium Web<br>Hosting for Your<br>Website</h1>
+                <p>Blazing fast web hosting for individuals and businesses of all sizes backed by 24×7×365 Support.</p>
+                
+                <div class="hero-buttons">
+                    <button class="btn btn-red" onclick="createAccount()">Create an Account</button>
+                    <button class="btn btn-outline" onclick="choosePlan()">Choose your plan</button>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="./image.png" alt="Woman working" class="main-image">
+                <div class="triangle top-right"></div>
+                <div class="triangle bottom-left"></div>
+                <div class="triangle small-right"></div>
+            </div>
+        </div>
+    </section>
+
+<section class="cloud-section">
+    <div class="container">
+        <h2 class="section-title">True Cloud Web Hosting</h2>
+        <p class="section-subtitle">
+            True Cloud Web Hosting. All of the hosting packages we offer are deployed instantly on our SSD powered cloud. 
+            We don't use dedicated servers that operate on single pieces of hardware. Our entire infrastructure is built to be reliable, secure, and scalable.
+        </p>
+
+        <div class="trust-logos">
+            <img src="./w1.png" alt="cPanel" title="cPanel">
+            <img src="./w2.png" alt="Imunify360" title="Imunify360">
+            <img src="./w3.png" alt="LiteSpeed" title="LiteSpeed">
+            <img src="./w4.png" alt="Softaculous" title="Softaculous">
+            <img src="./w5.png" alt="WordPress" title="WordPress">
+            <img src="./w6.png" alt="Cloudflare" title="Cloudflare">
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="icon-circle">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <h3>99.9% Uptime</h3>
+                <p>We Keep Your Web build Online 24x7x365. Downtime not only costs you lost visitors but also damages your reputation and search engine rankings.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon-circle">
+                    <i class="fas fa-cloud"></i>
+                </div>
+                <h3>Blazing Fast Web Hosting</h3>
+                <p>We Keep Your Web build Online 24x7x365. Downtime not only costs you lost visitors but also damages your reputation and search engine rankings.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon-circle">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>Free SSL Certificates</h3>
+                <p>We Keep Your Web build Online 24x7x365. Downtime not only costs you lost visitors but also damages your reputation and search engine rankings.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon-circle">
+                    <i class="fas fa-headset"></i>
+                </div>
+                <h3>24x7 Friendly Support</h3>
+                <p>We Keep Your Web build Online 24x7x365. Downtime not only costs you lost visitors but also damages your reputation and search engine rankings.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="pricing-section">
+    <div class="container">
+        <div class="pricing-header">
+            <h2>Ready to get started with <span class="brand-name">GII Technologies</span>?</h2>
+            <p class="subtitle">Choose the package that suits you</p>
+
+            <div class="toggle-container">
+                <span class="toggle-label monthly active">Monthly</span>
+                
+                <label class="switch">
+                    <input type="checkbox" id="billing-toggle">
+                    <span class="slider round"></span>
+                </label>
+                
+                <span class="toggle-label yearly">Yearly</span>
+                <span class="discount-badge">20% discount</span>
+            </div>
+        </div>
+
+        <div class="plan-tabs">
+            <button class="tab-btn active" data-plan="basic">Basic</button>
+            <button class="tab-btn" data-plan="premium">Premium</button>
+        </div>
+
+        <div id="plans-container" class="plans-grid">
+        </div>
+    </div>
+</section>
+
+<section class="pricing-cards-section">
+    <div class="container">
+        <div class="pricing-grid">
+            
+            <div class="plan-card">
+                <h3>Starter</h3>
+                <p class="plan-subtitle">with all your customers via all conversation channels in one central dashboard.</p>
+                
+                <div class="price">
+                    <span class="currency">$</span>
+                    <span class="amount">2.80</span>
+                    <span class="period">Per month</span>
+                </div>
+                
+                <button class="btn btn-outline">Choose this Plan</button>
+                
+                <ul class="features">
+                    <li><i class="fas fa-check"></i> 2GB SSD</li>
+                    <li><i class="fas fa-check"></i> 10GB Bandwidth</li>
+                    <li><i class="fas fa-check"></i> 15 Email Accounts</li>
+                    <li><i class="fas fa-check"></i> Unlimited Database</li>
+                    <li><i class="fas fa-check"></i> 4 Subdomains</li>
+                    <li><i class="fas fa-check"></i> 1 Parked Domain</li>
+                    <li><i class="fas fa-check"></i> 2 Websites</li>
+                    <li><i class="fas fa-check"></i> Free SSL</li>
+                    <li><i class="fas fa-check"></i> Softaculous</li>
+                </ul>
+            </div>
+
+            <div class="plan-card">
+                <h3>Standard</h3>
+                <p class="plan-subtitle">with all your customers via all conversation channels in one central dashboard.</p>
+                
+                <div class="price">
+                    <span class="currency">$</span>
+                    <span class="amount">4.20</span>
+                    <span class="period">Per month</span>
+                </div>
+                
+                <button class="btn btn-outline">Choose this Plan</button>
+                
+                <ul class="features">
+                    <li><i class="fas fa-check"></i> 2GB SSD</li>
+                    <li><i class="fas fa-check"></i> 10GB Bandwidth</li>
+                    <li><i class="fas fa-check"></i> 15 Email Accounts</li>
+                    <li><i class="fas fa-check"></i> Unlimited Database</li>
+                    <li><i class="fas fa-check"></i> 4 Subdomains</li>
+                    <li><i class="fas fa-check"></i> 1 Parked Domain</li>
+                    <li><i class="fas fa-check"></i> 2 Websites</li>
+                    <li><i class="fas fa-check"></i> Free SSL</li>
+                    <li><i class="fas fa-check"></i> Softaculous</li>
+                </ul>
+            </div>
+
+            <div class="plan-card">
+                <h3>Suprem</h3>
+                <p class="plan-subtitle">with all your customers via all conversation channels in one central dashboard.</p>
+                
+                <div class="price">
+                    <span class="currency">$</span>
+                    <span class="amount">7.00</span>
+                    <span class="period">Per month</span>
+                </div>
+                
+                <button class="btn btn-outline">Choose this Plan</button>
+                
+                <ul class="features">
+                    <li><i class="fas fa-check"></i> 2GB SSD</li>
+                    <li><i class="fas fa-check"></i> 10GB Bandwidth</li>
+                    <li><i class="fas fa-check"></i> 15 Email Accounts</li>
+                    <li><i class="fas fa-check"></i> Unlimited Database</li>
+                    <li><i class="fas fa-check"></i> 4 Subdomains</li>
+                    <li><i class="fas fa-check"></i> 1 Parked Domain</li>
+                    <li><i class="fas fa-check"></i> 2 Websites</li>
+                    <li><i class="fas fa-check"></i> Free SSL</li>
+                    <li><i class="fas fa-check"></i> Softaculous</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="testimonials-section">
+    <div class="container">
+        <div class="testimonials-header">
+            <div class="quote-icon">“</div>
+            <h2>Real Stories from<br>Real Customers</h2>
+            <p>Get inspired by these stories.</p>
+        </div>
+
+        <div class="testimonials-grid">
+        
+            <div class="testimonial-card">
+                <div class="logo-placeholder">
+                    <strong>CLI</strong>
+                    <span>Crypto Learn Invest.</span>
+                </div>
+                <p class="testimonial-text">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquip, purus sit amet luctus venenatis, lectus magna fringilla urna, porttitor rhoncus dolor purus non enim praesent element.
+                </p>
+                <div class="author">
+                    <strong>Floyd Miles</strong>
+                    <span>Vice President, CLI</span>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="logo-placeholder">
+                    <strong>JPNL</strong>
+                </div>
+                <p class="testimonial-text">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquip, purus sit amet luctus venenatis, lectus magna fringilla urna, porttitor rhoncus dolor purus non enim praesent element.
+                </p>
+                <div class="author">
+                    <strong>Jane Cooper</strong>
+                    <span>CEO, JPNL</span>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="logo-placeholder">
+                    <strong>LeeveOn Branding</strong>
+                </div>
+                <p class="testimonial-text">
+                    LemonWares saved our time in Hosting my company page.
+                </p>
+                <div class="author">
+                    <strong>Kristin Watson</strong>
+                    <span>Co-Founder, LeeveOn Branding</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="serve-section">
+    <div class="container">
+        
+        <div class="serve-top">
+            <div class="serve-left">
+                <h2>We serve over 100<br>Nigerian Websites</h2>
+                <p>Connect LemonWares with your favourite tools that<br>you use daily and keep things on track.</p>
+            </div>
+            
+            <div class="serve-logos">
+                <div class="logo-item"><img src="./iii1.png" alt=""></div>
+                <div class="logo-item"><img src="./iii2.png" alt=""></div>
+                <div class="logo-item"><img src="./iii3.png" alt=""></div>
+                <div class="logo-item"><img src="./iii4.png" alt=""></div>
+                <div class="logo-item"><img src="./iii5.png" alt=""></div>
+                <div class="logo-item"><img src="./iii6.png" alt=""></div>
+            </div>
+        </div>
+
+        <div class="cta-box">
+            <div class="red-triangle top-left"></div>
+            <div class="red-triangle bottom-right"></div>
+            
+            <h2>We're here to make your<br>website awesome.</h2>
+            
+            <button class="whatsapp-btn" onclick="contactWhatsApp()">
+                <i class="fab fa-whatsapp"></i>
+                Get in touch with us
+            </button>
+        </div>
+        
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <img src="./image copy.png" alt="G7 Technologies" class="footer-logo-img">
+                </div>
+                <p class="footer-desc">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquip, 
+                    purus sit amet luctus venenatis, lectus magna fringilla urna, 
+                    porttitor rhoncus dolor purus non enim praesent element.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Service</h4>
+                <ul>
+                    <li><a href="#">Domain</a></li>
+                    <li><a href="#">Shared Hosting</a></li>
+                    <li><a href="#">Cloud Hosting</a></li>
+                    <li><a href="#">Private Hosting</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Hosting</h4>
+                <ul>
+                    <li><a href="#">Cheap Hosting</a></li>
+                    <li><a href="#">Hosting Wordpress</a></li>
+                    <li><a href="#">Email Hosting</a></li>
+                    <li><a href="#">Hosting Unlimited</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Career</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Help</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Help support</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>Built by Jeremiah with  in Lagos. Copyright 2026</p>
+        </div>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
